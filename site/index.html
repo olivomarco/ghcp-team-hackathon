@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CityPulse Sprint Guide</title>
+    <meta
+      name="description"
+      content="Explore the Cross-Functional Team Sprint challenge, phase by phase and role by role."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__ornament hero__ornament--left"></div>
+        <div class="hero__ornament hero__ornament--right"></div>
+        <nav class="topbar">
+          <a class="topbar__brand" href="#challenge-overview">CityPulse Sprint Guide</a>
+          <div class="topbar__links">
+            <a href="#challenge-overview">Overview</a>
+            <a href="#phase-1-discovery-planning">Phases</a>
+            <a href="#getting-started">Setup</a>
+            <a href="./presentation/">Deck</a>
+          </div>
+        </nav>
+
+        <div class="hero__grid">
+          <section class="hero__copy">
+            <p class="eyebrow">GitHub Pages Companion</p>
+            <h1>Run the challenge like a real civic product sprint.</h1>
+            <p class="hero__lede" id="hero-subtitle"></p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#getting-started">Start the sprint</a>
+              <a class="button button--primary" href="./presentation/">Open kickoff deck</a>
+              <a class="button button--ghost" href="#stakeholder-brief">Read the brief</a>
+            </div>
+          </section>
+
+          <aside class="hero__panel">
+            <p class="hero__panel-label">Signal Board</p>
+            <div class="stats" id="hero-stats"></div>
+            <div class="hero__note">
+              <strong>Recommended flow</strong>
+              <p>
+                Read the brief, align on roles, pick a phase, then drill into the role-specific tasks.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section section--phase-rail">
+          <div class="section__header">
+            <p class="eyebrow">Sprint Map</p>
+            <h2>Five phases, one continuous handoff.</h2>
+          </div>
+          <div class="phase-rail" id="phase-rail"></div>
+        </section>
+
+        <section class="section section--roles">
+          <div class="section__header">
+            <p class="eyebrow">Role Navigator</p>
+            <h2>Slice the challenge by discipline.</h2>
+          </div>
+          <div class="role-filters" id="role-filters"></div>
+          <div class="library-layout">
+            <aside class="library-sidebar">
+              <div class="library-sidebar__block">
+                <label class="search-label" for="library-search">Search the challenge</label>
+                <input id="library-search" type="search" placeholder="Try dashboard, QA, deployment..." />
+              </div>
+              <div class="library-sidebar__block">
+                <p class="sidebar-heading">Library</p>
+                <div class="doc-list" id="doc-list"></div>
+              </div>
+            </aside>
+
+            <article class="viewer" id="viewer">
+              <div class="viewer__meta" id="viewer-meta"></div>
+              <div class="viewer__body" id="viewer-body"></div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

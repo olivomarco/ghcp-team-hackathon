@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CityPulse Hackathon Kickoff Deck</title>
+    <meta
+      name="description"
+      content="Kickoff presentation for the Cross-Functional Team Sprint hackathon challenge."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+    <link rel="stylesheet" href="./theme.css" />
+  </head>
+  <body>
+    <div class="reveal citypulse-deck">
+      <div class="slides">
+        <section class="title-slide" data-background-color="#efeff1">
+          <p class="kicker">GitHub Copilot Team Sprint</p>
+          <h1>CityPulse Hackathon Kickoff</h1>
+          <p class="lede">
+            A fast briefing for teams building a civic engagement app from Spark prototype to working demo.
+          </p>
+          <div class="hero-strip">
+            <span>8-10 hours</span>
+            <span>4-6 roles</span>
+            <span>5 phases</span>
+            <span>1 shipped demo</span>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Today at a Glance</p>
+          <h2>Agenda</h2>
+          <div class="agenda-track">
+            <article style="--tone: #2db7d9">
+              <time>09:00 - 09:45</time>
+              <strong>Welcome, Copilot Kickoff and Hackathon Briefing</strong>
+            </article>
+            <article style="--tone: #35c98b">
+              <time>09:45 - 13:00</time>
+              <strong>Hacking Session #1 - Use-Case Execution</strong>
+            </article>
+            <article style="--tone: #9aa0a6">
+              <time>13:00 - 14:00</time>
+              <strong>Lunch Break - Finger Food</strong>
+            </article>
+            <article style="--tone: #a66cff">
+              <time>14:00 - 15:30</time>
+              <strong>Hacking Session #2 - Integration, Tests, README</strong>
+            </article>
+            <article style="--tone: #f7b538">
+              <time>15:30 - 16:45</time>
+              <strong>Hacking Session #3 - Prepare Presentation and Jury Code Review</strong>
+            </article>
+            <article style="--tone: #ef476f">
+              <time>16:45 - 18:00</time>
+              <strong>Demos, Jury Deliberation and Winners Announcement</strong>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">What You Are Building</p>
+          <h2>CityPulse</h2>
+          <div class="split-grid">
+            <div>
+              <p>
+                The city needs a modern 311-style web app where residents report neighborhood issues,
+                discover events, and see what is happening around them.
+              </p>
+              <p>
+                Your goal is not to build everything. Your goal is to ship a coherent, testable, demoable slice.
+              </p>
+            </div>
+            <div class="feature-stack">
+              <span>Issue reports</span>
+              <span>Community events</span>
+              <span>Status tracking</span>
+              <span>Dashboard insights</span>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Do Not Start by Coding</p>
+          <h2>Start in GitHub Spark</h2>
+          <ol class="steps">
+            <li><strong>Product Owner prototypes first.</strong> Use Spark to create the core CityPulse screens quickly.</li>
+            <li><strong>The team reviews the prototype.</strong> Agree on the user flows, data fields, and scope.</li>
+            <li><strong>Export Spark to a repository.</strong> That repository becomes the handoff contract.</li>
+            <li><strong>Stop iterating in Spark.</strong> From this point forward, changes happen through GitHub Issues, branches, PRs, and reviews.</li>
+          </ol>
+        </section>
+
+        <section>
+          <p class="kicker">The Handoff</p>
+          <h2>The exported repo is your contract.</h2>
+          <div class="contract-card">
+            <p>
+              The Spark export captures what the PO, stakeholders, and team agreed to build. Developers can keep,
+              adapt, or rewrite generated code, but the screens and flows are the shared baseline.
+            </p>
+          </div>
+          <div class="rule-row">
+            <span>Prototype fast</span>
+            <span>Export once</span>
+            <span>Work in GitHub</span>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">How the Team Splits</p>
+          <h2>Parallel roles, shared backlog.</h2>
+          <div class="roles-grid">
+            <article><strong>Product Owner</strong><span>Stories, issues, board, acceptance, demo</span></article>
+            <article><strong>Backend Developer</strong><span>API, data model, validation, tests</span></article>
+            <article><strong>Frontend Developer</strong><span>UI, routing, integration, polish</span></article>
+            <article><strong>QA Engineer</strong><span>Test plan, E2E tests, bug reports</span></article>
+            <article><strong>DevOps Engineer</strong><span>Codespace, CI, scripts, deployment path</span></article>
+            <article><strong>Business Analyst</strong><span>Acceptance criteria, metrics, validation</span></article>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Sprint Path</p>
+          <h2>What happens when?</h2>
+          <div class="phase-ladder">
+            <div><span>01</span><strong>Discovery</strong><p>Prototype, export, write issues, plan sprint scope.</p></div>
+            <div><span>02</span><strong>Sprint 1</strong><p>Build core reports and events in parallel.</p></div>
+            <div><span>03</span><strong>Sprint 2</strong><p>Integrate, test, fix bugs, add the best stretch feature.</p></div>
+            <div><span>04</span><strong>Ship and Demo</strong><p>Run smoke tests, polish, rehearse, present.</p></div>
+            <div><span>05</span><strong>Agentic Workflows</strong><p>Optional: automate triage, QA, docs, and repo health.</p></div>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Your First 30 Minutes</p>
+          <h2>Move as one team.</h2>
+          <div class="timeline-cards">
+            <article><time>0-10 min</time><strong>Read the stakeholder brief together.</strong></article>
+            <article><time>10-20 min</time><strong>Pick roles and agree on the minimum demo slice.</strong></article>
+            <article><time>20-30 min</time><strong>PO starts Spark while engineers prepare instructions, agents, and scaffolding.</strong></article>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Use Copilot Deliberately</p>
+          <h2>Give it project context before asking for output.</h2>
+          <div class="prompt-board">
+            <div>
+              <strong>Write shared instructions</strong>
+              <p>Project name, stack, API conventions, test expectations, folder structure.</p>
+            </div>
+            <div>
+              <strong>Create role agents</strong>
+              <p>API architect, UI builder, test engineer, infrastructure guide, product strategist.</p>
+            </div>
+            <div>
+              <strong>Prompt with artifacts</strong>
+              <p>Reference the brief, API spec, user stories, and acceptance criteria in your prompts.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Keep Scope Ruthless</p>
+          <h2>Protect the demo.</h2>
+          <div class="priority-grid">
+            <article class="must"><strong>Must</strong><span>Submit report, view reports, browse events, deploy or run reliably.</span></article>
+            <article class="should"><strong>Should</strong><span>Dashboard, search and filters, stronger tests, better polish.</span></article>
+            <article class="could"><strong>Could</strong><span>Authentication, notifications, analytics events, advanced automation.</span></article>
+          </div>
+        </section>
+
+        <section>
+          <p class="kicker">Demo Readiness</p>
+          <h2>At 15:30, stop adding features.</h2>
+          <ol class="steps compact">
+            <li>Freeze scope and fix blockers only.</li>
+            <li>Prepare a short story: resident finds CityPulse, reports an issue, browses events.</li>
+            <li>Show quality: tests, CI, known issues, and what Copilot accelerated.</li>
+            <li>Have one public or Codespace URL ready before demo time.</li>
+          </ol>
+        </section>
+
+        <section class="closing-slide">
+          <p class="kicker">Open the Guide</p>
+          <h2>Now split by role and start Phase 1.</h2>
+          <p>
+            Use the Pages guide for detailed phase and role instructions. Keep the deck open only as the facilitator script.
+          </p>
+          <a class="deck-link" href="../#getting-started">Open the challenge guide</a>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        controls: true,
+        progress: true,
+        center: true,
+        transition: 'slide',
+        backgroundTransition: 'fade'
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "ghcp-team-hackathon-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs"
+  },
+  "dependencies": {
+    "marked": "^15.0.12"
+  }
+}

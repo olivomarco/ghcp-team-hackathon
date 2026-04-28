@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CityPulse icon">
+  <rect width="64" height="64" rx="8" fill="#1e1f27" />
+  <path d="M16 41c8-15 24-24 32-18 4 3 5 10 0 15-7 8-19 9-32 3Z" fill="#4bdbc5" />
+  <circle cx="43" cy="22" r="9" fill="#fcd200" />
+  <path d="M22 27h10v4H22zm0 8h17v4H22z" fill="#ffffff" opacity=".9" />
+</svg>
