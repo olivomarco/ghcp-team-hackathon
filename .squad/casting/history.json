@@ -1,0 +1,23 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "Ocean's Eleven",
+      "assignment_id": "2026-04-28-ghcp-team-hackathon",
+      "used_at": "2026-04-28T14:37:10Z"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "2026-04-28-ghcp-team-hackathon": {
+      "universe": "Ocean's Eleven",
+      "agents": {
+        "lead": "Danny",
+        "frontend-developer": "Linus",
+        "qa-engineer": "Livingston",
+        "content-docs": "Saul",
+        "scribe": "Scribe",
+        "ralph": "Ralph"
+      },
+      "created_at": "2026-04-28T14:37:10Z"
+    }
+  }
+}

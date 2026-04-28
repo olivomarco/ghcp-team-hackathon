@@ -1,14 +1,21 @@
 :root {
-  --deck-bg: #efeff1;
-  --deck-ink: #1e1f27;
-  --deck-muted: #5b5c64;
-  --deck-line: rgba(30, 31, 39, 0.13);
-  --deck-card: rgba(255, 255, 255, 0.92);
-  --deck-accent: #4f60d2;
-  --deck-accent-2: #1b59a5;
-  --deck-mint: #4bdbc5;
-  --deck-yellow: #fcd200;
+  --deck-blue: #4f60d2;
+  --deck-yellow: #fadd0b;
+  --deck-turquoise: #4bdbc5;
+  --deck-pink: #eb84cd;
   --deck-lime: #bad80a;
+  --deck-green: #6ea514;
+  --deck-white: #ffffff;
+  --deck-black: #1d1d1b;
+  --deck-alert-red: #e04232;
+  --deck-bg: #f5f6fa;
+  --deck-ink: var(--deck-black);
+  --deck-muted: #585858;
+  --deck-line: rgba(29, 29, 27, 0.13);
+  --deck-card: rgba(255, 255, 255, 0.92);
+  --deck-accent: var(--deck-blue);
+  --deck-accent-2: #3746a7;
+  --deck-mint: var(--deck-turquoise);
   --r-background-color: var(--deck-bg);
   --r-main-font: 'Azo Sans Regular', 'Open Sans', Helvetica, Arial, sans-serif;
   --r-main-color: var(--deck-ink);
@@ -22,8 +29,8 @@ body {
   font-family: var(--r-main-font);
   background:
     linear-gradient(135deg, rgba(79, 96, 210, 0.16) 0 22%, transparent 22% 100%),
-    linear-gradient(225deg, rgba(75, 219, 197, 0.22) 0 18%, transparent 18% 100%),
-    linear-gradient(180deg, #ffffff 0%, var(--deck-bg) 52%, #f7f7f8 100%);
+    linear-gradient(225deg, rgba(75, 219, 197, 0.23) 0 18%, transparent 18% 100%),
+    linear-gradient(180deg, #ffffff 0%, var(--deck-bg) 52%, #fbfbfd 100%);
 }
 
 body::before {
@@ -31,8 +38,8 @@ body::before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background-image: linear-gradient(rgba(30, 31, 39, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(30, 31, 39, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(29, 29, 27, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 29, 27, 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
   mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.58), transparent 88%);
 }
@@ -131,11 +138,17 @@ body::before {
   border: 1px solid color-mix(in srgb, var(--tone) 45%, transparent);
   border-left: 0.55rem solid var(--tone);
   border-radius: 1.1rem;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--tone) 22%, transparent), rgba(255, 255, 255, 0.65));
+  background: linear-gradient(90deg, color-mix(in srgb, var(--tone) 22%, transparent), rgba(255, 255, 255, 0.68));
 }
 
 .agenda-track time {
-  color: var(--tone);
+  display: inline-flex;
+  justify-self: start;
+  padding: 0.35rem 0.58rem;
+  border: 1px solid color-mix(in srgb, var(--tone) 55%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--tone) 16%, #ffffff);
+  color: var(--deck-ink);
   font-family: 'Azo Sans Black', 'Open Sans', Helvetica, Arial, sans-serif;
   font-weight: 800;
 }
@@ -205,7 +218,7 @@ body::before {
   border: 1px solid var(--deck-line);
   border-radius: 1rem;
   background: var(--deck-card);
-  box-shadow: 0 24px 70px rgba(30, 31, 39, 0.1);
+  box-shadow: 0 24px 70px rgba(29, 29, 27, 0.1);
 }
 
 .contract-card {
@@ -252,7 +265,7 @@ body::before {
   height: 2.8rem;
   margin-bottom: 0.8rem;
   border-radius: 999px;
-  background: var(--deck-ink);
+  background: linear-gradient(135deg, var(--deck-accent), var(--deck-pink));
   color: #ffffff;
   font-weight: 800;
 }
@@ -286,15 +299,15 @@ body::before {
 }
 
 .priority-grid .must {
-  border-top: 0.55rem solid #35c98b;
+  border-top: 0.55rem solid var(--deck-green);
 }
 
 .priority-grid .should {
-  border-top: 0.55rem solid #f7b538;
+  border-top: 0.55rem solid var(--deck-yellow);
 }
 
 .priority-grid .could {
-  border-top: 0.55rem solid #9aa0a6;
+  border-top: 0.55rem solid var(--deck-turquoise);
 }
 
 .compact li {

@@ -1,19 +1,29 @@
 :root {
-  --bg: #efeff1;
-  --bg-strong: #dddee3;
+  --brand-blue: #4f60d2;
+  --brand-yellow: #fadd0b;
+  --brand-turquoise: #4bdbc5;
+  --brand-pink: #eb84cd;
+  --brand-lime: #bad80a;
+  --brand-green: #6ea514;
+  --brand-white: #ffffff;
+  --brand-black: #1d1d1b;
+  --alert-red: #e04232;
+  --bg: #f5f6fa;
+  --bg-strong: #e6e9f4;
   --surface: rgba(255, 255, 255, 0.9);
   --surface-strong: #ffffff;
-  --ink: #1e1f27;
-  --muted: #5b5c64;
-  --accent: #4f60d2;
-  --accent-deep: #1b59a5;
-  --accent-soft: #dddee3;
-  --mint: #4bdbc5;
-  --yellow: #fcd200;
-  --lime: #bad80a;
-  --pink: #eb84cd;
-  --line: rgba(30, 31, 39, 0.12);
-  --shadow: 0 20px 50px rgba(30, 31, 39, 0.1);
+  --ink: var(--brand-black);
+  --muted: #585858;
+  --accent: var(--brand-blue);
+  --accent-deep: #3746a7;
+  --accent-soft: #e6e9f4;
+  --mint: var(--brand-turquoise);
+  --yellow: var(--brand-yellow);
+  --lime: var(--brand-lime);
+  --green: var(--brand-green);
+  --pink: var(--brand-pink);
+  --line: rgba(29, 29, 27, 0.12);
+  --shadow: 0 20px 50px rgba(29, 29, 27, 0.1);
   --radius-xl: 8px;
   --radius-lg: 8px;
   --radius-md: 8px;
@@ -35,8 +45,8 @@ body {
   color: var(--ink);
   background:
     linear-gradient(135deg, rgba(79, 96, 210, 0.16) 0 22%, transparent 22% 100%),
-    linear-gradient(225deg, rgba(75, 219, 197, 0.22) 0 18%, transparent 18% 100%),
-    linear-gradient(180deg, #ffffff 0%, var(--bg) 48%, #f7f7f8 100%);
+    linear-gradient(225deg, rgba(75, 219, 197, 0.23) 0 18%, transparent 18% 100%),
+    linear-gradient(180deg, #ffffff 0%, var(--bg) 48%, #fbfbfd 100%);
 }
 
 body::before {
@@ -44,8 +54,8 @@ body::before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background-image: linear-gradient(rgba(30, 31, 39, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(30, 31, 39, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(29, 29, 27, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 29, 27, 0.045) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.42), transparent 92%);
 }
@@ -72,7 +82,7 @@ a {
   width: 26rem;
   height: 6rem;
   border-radius: 8px;
-  background: linear-gradient(90deg, var(--yellow), var(--mint), var(--accent));
+  background: linear-gradient(90deg, var(--yellow), var(--mint), var(--pink), var(--accent));
   opacity: 0.58;
   transform: rotate(-8deg);
 }
@@ -225,7 +235,7 @@ a {
   padding: 1rem;
   border-radius: var(--radius-md);
   background: var(--surface-strong);
-  border: 1px solid rgba(30, 31, 39, 0.08);
+  border: 1px solid rgba(29, 29, 27, 0.08);
 }
 
 .stat__value {
@@ -243,7 +253,7 @@ a {
 .hero__note {
   padding: 1rem 1.1rem;
   border-radius: var(--radius-md);
-  background: linear-gradient(135deg, rgba(252, 210, 0, 0.3), rgba(75, 219, 197, 0.18));
+  background: linear-gradient(135deg, rgba(250, 221, 11, 0.34), rgba(75, 219, 197, 0.18));
 }
 
 .hero__note p {
@@ -299,7 +309,7 @@ a {
   height: 3rem;
   border-radius: 999px;
   font-weight: 700;
-  background: var(--ink);
+  background: linear-gradient(135deg, var(--accent), var(--pink));
   color: #ffffff;
 }
 
@@ -324,7 +334,7 @@ a {
 .viewer__tags span,
 .role-chip {
   border-radius: 999px;
-  border: 1px solid rgba(30, 31, 39, 0.12);
+  border: 1px solid rgba(29, 29, 27, 0.12);
   background: rgba(255, 255, 255, 0.6);
 }
 
@@ -349,7 +359,7 @@ a {
 
 .role-chip.is-active {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--ink), var(--accent));
+  background: linear-gradient(135deg, var(--accent), var(--green));
   color: white;
 }
 
@@ -376,7 +386,7 @@ a {
   width: 100%;
   min-height: 3rem;
   padding: 0 0.95rem;
-  border: 1px solid rgba(30, 31, 39, 0.15);
+  border: 1px solid rgba(29, 29, 27, 0.15);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.8);
   font: inherit;
@@ -398,9 +408,9 @@ a {
   z-index: 1;
   margin: 0;
   padding: 0.48rem 0.65rem;
-  border: 1px solid rgba(30, 31, 39, 0.08);
+  border: 1px solid rgba(29, 29, 27, 0.08);
   border-radius: var(--radius-md);
-  background: rgba(239, 239, 241, 0.94);
+  background: rgba(230, 233, 244, 0.94);
   color: var(--ink);
   font-family: 'Azo Sans Bold', 'Open Sans', Helvetica, Arial, sans-serif;
   font-size: 0.78rem;
@@ -414,7 +424,7 @@ a {
   padding: 0.82rem 0.85rem;
   text-decoration: none;
   border-radius: var(--radius-md);
-  border: 1px solid rgba(30, 31, 39, 0.09);
+  border: 1px solid rgba(29, 29, 27, 0.09);
   border-left: 0.28rem solid transparent;
   background: rgba(255, 255, 255, 0.64);
   transition:
@@ -430,7 +440,7 @@ a {
   border-color: rgba(79, 96, 210, 0.38);
   border-left-color: var(--accent);
   background: #ffffff;
-  box-shadow: 0 14px 32px rgba(30, 31, 39, 0.08);
+  box-shadow: 0 14px 32px rgba(29, 29, 27, 0.08);
   transform: translateX(2px);
 }
 
@@ -458,7 +468,7 @@ a {
   width: 1.85rem;
   height: 1.55rem;
   border-radius: 999px;
-  background: var(--ink);
+  background: var(--accent);
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 800;
@@ -502,7 +512,7 @@ a {
 }
 
 .doc-link--phase {
-  border-left-color: rgba(252, 210, 0, 0.7);
+  border-left-color: rgba(250, 221, 11, 0.76);
 }
 
 .doc-link--role {
@@ -606,7 +616,7 @@ a {
 .viewer__body code {
   padding: 0.15rem 0.4rem;
   border-radius: 0.4rem;
-  background: rgba(30, 31, 39, 0.08);
+  background: rgba(29, 29, 27, 0.08);
   font-family: 'SFMono-Regular', 'Liberation Mono', 'Courier New';
   font-size: 0.92em;
 }
@@ -615,7 +625,7 @@ a {
   overflow: auto;
   padding: 1rem;
   border-radius: var(--radius-md);
-  background: #1e1f27;
+  background: var(--ink);
   color: #ffffff;
 }
 
@@ -637,11 +647,11 @@ a {
 .viewer__body td {
   padding: 0.8rem;
   text-align: left;
-  border-bottom: 1px solid rgba(30, 31, 39, 0.08);
+  border-bottom: 1px solid rgba(29, 29, 27, 0.08);
 }
 
 .viewer__body th {
-  background: rgba(30, 31, 39, 0.06);
+  background: rgba(29, 29, 27, 0.06);
   color: var(--ink);
 }
 
@@ -655,7 +665,7 @@ a {
   border: 1px solid rgba(79, 96, 210, 0.22);
   border-left: 0.35rem solid var(--accent);
   border-radius: var(--radius-md);
-  background: linear-gradient(135deg, rgba(79, 96, 210, 0.12), rgba(75, 219, 197, 0.14));
+  background: linear-gradient(135deg, rgba(79, 96, 210, 0.12), rgba(75, 219, 197, 0.14), rgba(235, 132, 205, 0.1));
 }
 
 .viewer-role-focus__eyebrow {
@@ -691,7 +701,7 @@ a {
 }
 
 .viewer__body tr.is-selected-role td {
-  background: rgba(252, 210, 0, 0.2);
+  background: rgba(250, 221, 11, 0.22);
   color: var(--ink);
 }
 

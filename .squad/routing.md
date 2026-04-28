@@ -6,12 +6,12 @@ How to decide who handles what.
 
 | Work Type | Route To | Examples |
 |-----------|----------|----------|
-| {domain 1} | {Name} | {example tasks} |
-| {domain 2} | {Name} | {example tasks} |
-| {domain 3} | {Name} | {example tasks} |
-| Code review | {Name} | Review PRs, check quality, suggest improvements |
-| Testing | {Name} | Write tests, find edge cases, verify fixes |
-| Scope & priorities | {Name} | What to build next, trade-offs, decisions |
+| Visual direction and scope | Danny | Brand palette, UX direction, design trade-offs |
+| Frontend implementation | Linus | Site CSS, slide CSS, HTML/JS UI changes |
+| Content and docs | Saul | Agenda wording, guide copy, consistency across pages |
+| Code review | Danny | Review PRs, check quality, suggest improvements |
+| Testing | Livingston | Browser checks, responsive QA, accessibility sanity checks |
+| Scope & priorities | Danny | What to build next, trade-offs, decisions |
 | Session logging | Scribe | Automatic — never needs routing |
 
 ## Issue Routing
