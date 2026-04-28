@@ -10,6 +10,7 @@ When you open the repo in a devcontainer or Codespace, the post-create setup wil
 
 - Reset `.github/copilot-instructions.md` so the team starts fresh
 - Remove any inherited sample agents and skills from `.github/`
+- Remove any inherited GitHub Actions workflows from `.github/workflows/`
 - Detach the `origin` remote so you do not accidentally push back to the template repo
 
 After the container finishes building, continue with the steps below.
